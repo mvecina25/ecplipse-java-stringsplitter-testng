@@ -1,0 +1,3 @@
+# Build output (Eclipse classes, TestNG reports)
+bin/
+test-output/
